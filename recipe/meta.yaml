@@ -3,7 +3,7 @@
 
 package:
   name: r-tidyquant
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: aa129971b84ca0f99ce745b039e94dce67a67aa7c49f811cbfb398c4b3a1f99f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
